@@ -1,0 +1,22 @@
+[project]
+name = "anki-mcp"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "David Trufanov",email = "david.trufanov@siberianai.tsu.ru"}
+]
+readme = "README.md"
+requires-python = ">=3.11, <4.0.0"
+dependencies = [
+    "aiohttp (>=3.12.15,<4.0.0)",
+    "mcp[cli] (>=1.16.0,<2.0.0)",
+    "langchain-ollama (>=0.3.10,<0.4.0)",
+    "dotenv (>=0.9.9,<0.10.0)",
+    "langgraph (>=0.6.8,<0.7.0)",
+    "langchain-mcp-adapters (>=0.1.11,<0.2.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
